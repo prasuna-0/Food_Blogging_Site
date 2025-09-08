@@ -1,0 +1,11 @@
+wwwroot\images\56184a8a-79dd-412d-8795-30151e0b9131.jpeg
+wwwroot\images\a63f4a71-5650-4247-837a-62c98e1a1eda.jpeg
+wwwroot\images\appetizers.jpeg
+wwwroot\images\be8290ec-29c2-4c82-b939-b372c4e3f251.jpeg
+wwwroot\images\cook.jpeg
+wwwroot\images\drink.jpeg
+wwwroot\images\fd701cf7-61e5-4904-a330-94ec409b5041.jpeg
+wwwroot\images\Rice.jpg
+wwwroot\images\s1.webp
+wwwroot\images\salad.jpg
+wwwroot\images\sports.webp

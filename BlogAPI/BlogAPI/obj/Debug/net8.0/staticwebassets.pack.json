@@ -1,0 +1,69 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Project1\\BlogAPI\\BlogAPI\\wwwroot\\images\\56184a8a-79dd-412d-8795-30151e0b9131.jpeg",
+      "PackagePath": "staticwebassets\\images\\56184a8a-79dd-412d-8795-30151e0b9131.jpeg"
+    },
+    {
+      "Id": "C:\\Project1\\BlogAPI\\BlogAPI\\wwwroot\\images\\Rice.jpg",
+      "PackagePath": "staticwebassets\\images\\Rice.jpg"
+    },
+    {
+      "Id": "C:\\Project1\\BlogAPI\\BlogAPI\\wwwroot\\images\\a63f4a71-5650-4247-837a-62c98e1a1eda.jpeg",
+      "PackagePath": "staticwebassets\\images\\a63f4a71-5650-4247-837a-62c98e1a1eda.jpeg"
+    },
+    {
+      "Id": "C:\\Project1\\BlogAPI\\BlogAPI\\wwwroot\\images\\appetizers.jpeg",
+      "PackagePath": "staticwebassets\\images\\appetizers.jpeg"
+    },
+    {
+      "Id": "C:\\Project1\\BlogAPI\\BlogAPI\\wwwroot\\images\\be8290ec-29c2-4c82-b939-b372c4e3f251.jpeg",
+      "PackagePath": "staticwebassets\\images\\be8290ec-29c2-4c82-b939-b372c4e3f251.jpeg"
+    },
+    {
+      "Id": "C:\\Project1\\BlogAPI\\BlogAPI\\wwwroot\\images\\cook.jpeg",
+      "PackagePath": "staticwebassets\\images\\cook.jpeg"
+    },
+    {
+      "Id": "C:\\Project1\\BlogAPI\\BlogAPI\\wwwroot\\images\\drink.jpeg",
+      "PackagePath": "staticwebassets\\images\\drink.jpeg"
+    },
+    {
+      "Id": "C:\\Project1\\BlogAPI\\BlogAPI\\wwwroot\\images\\fd701cf7-61e5-4904-a330-94ec409b5041.jpeg",
+      "PackagePath": "staticwebassets\\images\\fd701cf7-61e5-4904-a330-94ec409b5041.jpeg"
+    },
+    {
+      "Id": "C:\\Project1\\BlogAPI\\BlogAPI\\wwwroot\\images\\s1.webp",
+      "PackagePath": "staticwebassets\\images\\s1.webp"
+    },
+    {
+      "Id": "C:\\Project1\\BlogAPI\\BlogAPI\\wwwroot\\images\\salad.jpg",
+      "PackagePath": "staticwebassets\\images\\salad.jpg"
+    },
+    {
+      "Id": "C:\\Project1\\BlogAPI\\BlogAPI\\wwwroot\\images\\sports.webp",
+      "PackagePath": "staticwebassets\\images\\sports.webp"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.BlogAPI.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.BlogAPI.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.BlogAPI.props",
+      "PackagePath": "build\\BlogAPI.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.BlogAPI.props",
+      "PackagePath": "buildMultiTargeting\\BlogAPI.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.BlogAPI.props",
+      "PackagePath": "buildTransitive\\BlogAPI.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

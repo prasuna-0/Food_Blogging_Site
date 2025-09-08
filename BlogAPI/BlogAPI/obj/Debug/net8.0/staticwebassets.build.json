@@ -1,0 +1,1155 @@
+{
+  "Version": 1,
+  "Hash": "KzRcONPWBymEvSJ8emtmgP4up6XvuXWkr9uLejCFqqU=",
+  "Source": "BlogAPI",
+  "BasePath": "_content/BlogAPI",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "BlogAPI\\wwwroot",
+      "Source": "BlogAPI",
+      "ContentRoot": "C:\\Project1\\BlogAPI\\BlogAPI\\wwwroot\\",
+      "BasePath": "_content/BlogAPI",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "C:\\Project1\\BlogAPI\\BlogAPI\\wwwroot\\images\\56184a8a-79dd-412d-8795-30151e0b9131.jpeg",
+      "SourceId": "BlogAPI",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Project1\\BlogAPI\\BlogAPI\\wwwroot\\",
+      "BasePath": "_content/BlogAPI",
+      "RelativePath": "images/56184a8a-79dd-412d-8795-30151e0b9131#[.{fingerprint}]?.jpeg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "ajmcu32htt",
+      "Integrity": "FicL2MOnsFMlGcX3b0W/BSQp+5FQyuGx7nU5lIUwyKU=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\56184a8a-79dd-412d-8795-30151e0b9131.jpeg"
+    },
+    {
+      "Identity": "C:\\Project1\\BlogAPI\\BlogAPI\\wwwroot\\images\\a63f4a71-5650-4247-837a-62c98e1a1eda.jpeg",
+      "SourceId": "BlogAPI",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Project1\\BlogAPI\\BlogAPI\\wwwroot\\",
+      "BasePath": "_content/BlogAPI",
+      "RelativePath": "images/a63f4a71-5650-4247-837a-62c98e1a1eda#[.{fingerprint}]?.jpeg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "8jltd3sxjd",
+      "Integrity": "RCtVs1H4a8Y9bAHsxO5rLcQQO6CTkT+z1AkWeDNkaq4=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\a63f4a71-5650-4247-837a-62c98e1a1eda.jpeg"
+    },
+    {
+      "Identity": "C:\\Project1\\BlogAPI\\BlogAPI\\wwwroot\\images\\appetizers.jpeg",
+      "SourceId": "BlogAPI",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Project1\\BlogAPI\\BlogAPI\\wwwroot\\",
+      "BasePath": "_content/BlogAPI",
+      "RelativePath": "images/appetizers#[.{fingerprint}]?.jpeg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "ua3gl2pjkk",
+      "Integrity": "tkE2xXfYgiYWw3+acdfmyaYIg5fB7m57axj5KdVlRts=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\appetizers.jpeg"
+    },
+    {
+      "Identity": "C:\\Project1\\BlogAPI\\BlogAPI\\wwwroot\\images\\be8290ec-29c2-4c82-b939-b372c4e3f251.jpeg",
+      "SourceId": "BlogAPI",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Project1\\BlogAPI\\BlogAPI\\wwwroot\\",
+      "BasePath": "_content/BlogAPI",
+      "RelativePath": "images/be8290ec-29c2-4c82-b939-b372c4e3f251#[.{fingerprint}]?.jpeg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "8jltd3sxjd",
+      "Integrity": "RCtVs1H4a8Y9bAHsxO5rLcQQO6CTkT+z1AkWeDNkaq4=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\be8290ec-29c2-4c82-b939-b372c4e3f251.jpeg"
+    },
+    {
+      "Identity": "C:\\Project1\\BlogAPI\\BlogAPI\\wwwroot\\images\\cook.jpeg",
+      "SourceId": "BlogAPI",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Project1\\BlogAPI\\BlogAPI\\wwwroot\\",
+      "BasePath": "_content/BlogAPI",
+      "RelativePath": "images/cook#[.{fingerprint}]?.jpeg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "rj1ayqaqlz",
+      "Integrity": "qa+C+NNwYNilATe5PUITOcMyor4Zyccz5MXoNXMHalo=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\cook.jpeg"
+    },
+    {
+      "Identity": "C:\\Project1\\BlogAPI\\BlogAPI\\wwwroot\\images\\drink.jpeg",
+      "SourceId": "BlogAPI",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Project1\\BlogAPI\\BlogAPI\\wwwroot\\",
+      "BasePath": "_content/BlogAPI",
+      "RelativePath": "images/drink#[.{fingerprint}]?.jpeg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "rwh7u4fl9j",
+      "Integrity": "a/TSyosMVO1nfj5Tt/uEZv1BMxKcF5HHGnYe9Ufl+yE=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\drink.jpeg"
+    },
+    {
+      "Identity": "C:\\Project1\\BlogAPI\\BlogAPI\\wwwroot\\images\\fd701cf7-61e5-4904-a330-94ec409b5041.jpeg",
+      "SourceId": "BlogAPI",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Project1\\BlogAPI\\BlogAPI\\wwwroot\\",
+      "BasePath": "_content/BlogAPI",
+      "RelativePath": "images/fd701cf7-61e5-4904-a330-94ec409b5041#[.{fingerprint}]?.jpeg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "03zp9z2d24",
+      "Integrity": "3PJm/t+TdpVgoY8xmGNEQOZpgibrXl9m28OY067Q3Vk=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\fd701cf7-61e5-4904-a330-94ec409b5041.jpeg"
+    },
+    {
+      "Identity": "C:\\Project1\\BlogAPI\\BlogAPI\\wwwroot\\images\\Rice.jpg",
+      "SourceId": "BlogAPI",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Project1\\BlogAPI\\BlogAPI\\wwwroot\\",
+      "BasePath": "_content/BlogAPI",
+      "RelativePath": "images/Rice#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "dlptgeyyge",
+      "Integrity": "LzHvSuupcSmMHlO4mqaxBfTyar+j5aIU2IsXFOaPtic=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\Rice.jpg"
+    },
+    {
+      "Identity": "C:\\Project1\\BlogAPI\\BlogAPI\\wwwroot\\images\\s1.webp",
+      "SourceId": "BlogAPI",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Project1\\BlogAPI\\BlogAPI\\wwwroot\\",
+      "BasePath": "_content/BlogAPI",
+      "RelativePath": "images/s1#[.{fingerprint}]?.webp",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "pm7rqnz856",
+      "Integrity": "n1o/JBhdRmWH13dEFz1RUSVQQUFOxIjFWwVPrDHSJx0=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\s1.webp"
+    },
+    {
+      "Identity": "C:\\Project1\\BlogAPI\\BlogAPI\\wwwroot\\images\\salad.jpg",
+      "SourceId": "BlogAPI",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Project1\\BlogAPI\\BlogAPI\\wwwroot\\",
+      "BasePath": "_content/BlogAPI",
+      "RelativePath": "images/salad#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "iypc3e8td2",
+      "Integrity": "aqlV7ZnD8oBZLpzfVovTmwNUj8JMziAsg/4EuQuj0q4=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\salad.jpg"
+    },
+    {
+      "Identity": "C:\\Project1\\BlogAPI\\BlogAPI\\wwwroot\\images\\sports.webp",
+      "SourceId": "BlogAPI",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Project1\\BlogAPI\\BlogAPI\\wwwroot\\",
+      "BasePath": "_content/BlogAPI",
+      "RelativePath": "images/sports#[.{fingerprint}]?.webp",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "8bnz7bafnh",
+      "Integrity": "xDPZK+NaK0cP6fRwlaQ0gjkVjDRIj2Au2Riyqpg6a2Q=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\sports.webp"
+    }
+  ],
+  "Endpoints": [
+    {
+      "Route": "images/56184a8a-79dd-412d-8795-30151e0b9131.ajmcu32htt.jpeg",
+      "AssetFile": "C:\\Project1\\BlogAPI\\BlogAPI\\wwwroot\\images\\56184a8a-79dd-412d-8795-30151e0b9131.jpeg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "9653"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"FicL2MOnsFMlGcX3b0W/BSQp+5FQyuGx7nU5lIUwyKU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 07 Sep 2025 05:52:44 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "ajmcu32htt"
+        },
+        {
+          "Name": "label",
+          "Value": "images/56184a8a-79dd-412d-8795-30151e0b9131.jpeg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-FicL2MOnsFMlGcX3b0W/BSQp+5FQyuGx7nU5lIUwyKU="
+        }
+      ]
+    },
+    {
+      "Route": "images/56184a8a-79dd-412d-8795-30151e0b9131.jpeg",
+      "AssetFile": "C:\\Project1\\BlogAPI\\BlogAPI\\wwwroot\\images\\56184a8a-79dd-412d-8795-30151e0b9131.jpeg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "9653"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"FicL2MOnsFMlGcX3b0W/BSQp+5FQyuGx7nU5lIUwyKU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 07 Sep 2025 05:52:44 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-FicL2MOnsFMlGcX3b0W/BSQp+5FQyuGx7nU5lIUwyKU="
+        }
+      ]
+    },
+    {
+      "Route": "images/a63f4a71-5650-4247-837a-62c98e1a1eda.8jltd3sxjd.jpeg",
+      "AssetFile": "C:\\Project1\\BlogAPI\\BlogAPI\\wwwroot\\images\\a63f4a71-5650-4247-837a-62c98e1a1eda.jpeg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "11991"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"RCtVs1H4a8Y9bAHsxO5rLcQQO6CTkT+z1AkWeDNkaq4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 07 Sep 2025 05:24:07 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "8jltd3sxjd"
+        },
+        {
+          "Name": "label",
+          "Value": "images/a63f4a71-5650-4247-837a-62c98e1a1eda.jpeg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-RCtVs1H4a8Y9bAHsxO5rLcQQO6CTkT+z1AkWeDNkaq4="
+        }
+      ]
+    },
+    {
+      "Route": "images/a63f4a71-5650-4247-837a-62c98e1a1eda.jpeg",
+      "AssetFile": "C:\\Project1\\BlogAPI\\BlogAPI\\wwwroot\\images\\a63f4a71-5650-4247-837a-62c98e1a1eda.jpeg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "11991"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"RCtVs1H4a8Y9bAHsxO5rLcQQO6CTkT+z1AkWeDNkaq4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 07 Sep 2025 05:24:07 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-RCtVs1H4a8Y9bAHsxO5rLcQQO6CTkT+z1AkWeDNkaq4="
+        }
+      ]
+    },
+    {
+      "Route": "images/appetizers.jpeg",
+      "AssetFile": "C:\\Project1\\BlogAPI\\BlogAPI\\wwwroot\\images\\appetizers.jpeg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "13469"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"tkE2xXfYgiYWw3+acdfmyaYIg5fB7m57axj5KdVlRts=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 07 Sep 2025 05:47:53 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-tkE2xXfYgiYWw3+acdfmyaYIg5fB7m57axj5KdVlRts="
+        }
+      ]
+    },
+    {
+      "Route": "images/appetizers.ua3gl2pjkk.jpeg",
+      "AssetFile": "C:\\Project1\\BlogAPI\\BlogAPI\\wwwroot\\images\\appetizers.jpeg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "13469"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"tkE2xXfYgiYWw3+acdfmyaYIg5fB7m57axj5KdVlRts=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 07 Sep 2025 05:47:53 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "ua3gl2pjkk"
+        },
+        {
+          "Name": "label",
+          "Value": "images/appetizers.jpeg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-tkE2xXfYgiYWw3+acdfmyaYIg5fB7m57axj5KdVlRts="
+        }
+      ]
+    },
+    {
+      "Route": "images/be8290ec-29c2-4c82-b939-b372c4e3f251.8jltd3sxjd.jpeg",
+      "AssetFile": "C:\\Project1\\BlogAPI\\BlogAPI\\wwwroot\\images\\be8290ec-29c2-4c82-b939-b372c4e3f251.jpeg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "11991"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"RCtVs1H4a8Y9bAHsxO5rLcQQO6CTkT+z1AkWeDNkaq4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 07 Sep 2025 05:27:12 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "8jltd3sxjd"
+        },
+        {
+          "Name": "label",
+          "Value": "images/be8290ec-29c2-4c82-b939-b372c4e3f251.jpeg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-RCtVs1H4a8Y9bAHsxO5rLcQQO6CTkT+z1AkWeDNkaq4="
+        }
+      ]
+    },
+    {
+      "Route": "images/be8290ec-29c2-4c82-b939-b372c4e3f251.jpeg",
+      "AssetFile": "C:\\Project1\\BlogAPI\\BlogAPI\\wwwroot\\images\\be8290ec-29c2-4c82-b939-b372c4e3f251.jpeg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "11991"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"RCtVs1H4a8Y9bAHsxO5rLcQQO6CTkT+z1AkWeDNkaq4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 07 Sep 2025 05:27:12 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-RCtVs1H4a8Y9bAHsxO5rLcQQO6CTkT+z1AkWeDNkaq4="
+        }
+      ]
+    },
+    {
+      "Route": "images/cook.jpeg",
+      "AssetFile": "C:\\Project1\\BlogAPI\\BlogAPI\\wwwroot\\images\\cook.jpeg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "7387"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"qa+C+NNwYNilATe5PUITOcMyor4Zyccz5MXoNXMHalo=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 07 Sep 2025 05:50:33 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-qa+C+NNwYNilATe5PUITOcMyor4Zyccz5MXoNXMHalo="
+        }
+      ]
+    },
+    {
+      "Route": "images/cook.rj1ayqaqlz.jpeg",
+      "AssetFile": "C:\\Project1\\BlogAPI\\BlogAPI\\wwwroot\\images\\cook.jpeg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "7387"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"qa+C+NNwYNilATe5PUITOcMyor4Zyccz5MXoNXMHalo=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 07 Sep 2025 05:50:33 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "rj1ayqaqlz"
+        },
+        {
+          "Name": "label",
+          "Value": "images/cook.jpeg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-qa+C+NNwYNilATe5PUITOcMyor4Zyccz5MXoNXMHalo="
+        }
+      ]
+    },
+    {
+      "Route": "images/drink.jpeg",
+      "AssetFile": "C:\\Project1\\BlogAPI\\BlogAPI\\wwwroot\\images\\drink.jpeg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "7939"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"a/TSyosMVO1nfj5Tt/uEZv1BMxKcF5HHGnYe9Ufl+yE=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 07 Sep 2025 05:42:05 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-a/TSyosMVO1nfj5Tt/uEZv1BMxKcF5HHGnYe9Ufl+yE="
+        }
+      ]
+    },
+    {
+      "Route": "images/drink.rwh7u4fl9j.jpeg",
+      "AssetFile": "C:\\Project1\\BlogAPI\\BlogAPI\\wwwroot\\images\\drink.jpeg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "7939"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"a/TSyosMVO1nfj5Tt/uEZv1BMxKcF5HHGnYe9Ufl+yE=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 07 Sep 2025 05:42:05 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "rwh7u4fl9j"
+        },
+        {
+          "Name": "label",
+          "Value": "images/drink.jpeg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-a/TSyosMVO1nfj5Tt/uEZv1BMxKcF5HHGnYe9Ufl+yE="
+        }
+      ]
+    },
+    {
+      "Route": "images/fd701cf7-61e5-4904-a330-94ec409b5041.03zp9z2d24.jpeg",
+      "AssetFile": "C:\\Project1\\BlogAPI\\BlogAPI\\wwwroot\\images\\fd701cf7-61e5-4904-a330-94ec409b5041.jpeg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "9198"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"3PJm/t+TdpVgoY8xmGNEQOZpgibrXl9m28OY067Q3Vk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 07 Sep 2025 05:52:26 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "03zp9z2d24"
+        },
+        {
+          "Name": "label",
+          "Value": "images/fd701cf7-61e5-4904-a330-94ec409b5041.jpeg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-3PJm/t+TdpVgoY8xmGNEQOZpgibrXl9m28OY067Q3Vk="
+        }
+      ]
+    },
+    {
+      "Route": "images/fd701cf7-61e5-4904-a330-94ec409b5041.jpeg",
+      "AssetFile": "C:\\Project1\\BlogAPI\\BlogAPI\\wwwroot\\images\\fd701cf7-61e5-4904-a330-94ec409b5041.jpeg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "9198"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"3PJm/t+TdpVgoY8xmGNEQOZpgibrXl9m28OY067Q3Vk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 07 Sep 2025 05:52:26 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-3PJm/t+TdpVgoY8xmGNEQOZpgibrXl9m28OY067Q3Vk="
+        }
+      ]
+    },
+    {
+      "Route": "images/Rice.dlptgeyyge.jpg",
+      "AssetFile": "C:\\Project1\\BlogAPI\\BlogAPI\\wwwroot\\images\\Rice.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "186519"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"LzHvSuupcSmMHlO4mqaxBfTyar+j5aIU2IsXFOaPtic=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 07 Sep 2025 05:43:33 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "dlptgeyyge"
+        },
+        {
+          "Name": "label",
+          "Value": "images/Rice.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-LzHvSuupcSmMHlO4mqaxBfTyar+j5aIU2IsXFOaPtic="
+        }
+      ]
+    },
+    {
+      "Route": "images/Rice.jpg",
+      "AssetFile": "C:\\Project1\\BlogAPI\\BlogAPI\\wwwroot\\images\\Rice.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "186519"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"LzHvSuupcSmMHlO4mqaxBfTyar+j5aIU2IsXFOaPtic=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 07 Sep 2025 05:43:33 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-LzHvSuupcSmMHlO4mqaxBfTyar+j5aIU2IsXFOaPtic="
+        }
+      ]
+    },
+    {
+      "Route": "images/s1.pm7rqnz856.webp",
+      "AssetFile": "C:\\Project1\\BlogAPI\\BlogAPI\\wwwroot\\images\\s1.webp",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "6846"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/webp"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"n1o/JBhdRmWH13dEFz1RUSVQQUFOxIjFWwVPrDHSJx0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 07 Sep 2025 05:33:19 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "pm7rqnz856"
+        },
+        {
+          "Name": "label",
+          "Value": "images/s1.webp"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-n1o/JBhdRmWH13dEFz1RUSVQQUFOxIjFWwVPrDHSJx0="
+        }
+      ]
+    },
+    {
+      "Route": "images/s1.webp",
+      "AssetFile": "C:\\Project1\\BlogAPI\\BlogAPI\\wwwroot\\images\\s1.webp",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "6846"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/webp"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"n1o/JBhdRmWH13dEFz1RUSVQQUFOxIjFWwVPrDHSJx0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 07 Sep 2025 05:33:19 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-n1o/JBhdRmWH13dEFz1RUSVQQUFOxIjFWwVPrDHSJx0="
+        }
+      ]
+    },
+    {
+      "Route": "images/salad.iypc3e8td2.jpg",
+      "AssetFile": "C:\\Project1\\BlogAPI\\BlogAPI\\wwwroot\\images\\salad.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "196973"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"aqlV7ZnD8oBZLpzfVovTmwNUj8JMziAsg/4EuQuj0q4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 07 Sep 2025 05:40:00 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "iypc3e8td2"
+        },
+        {
+          "Name": "label",
+          "Value": "images/salad.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-aqlV7ZnD8oBZLpzfVovTmwNUj8JMziAsg/4EuQuj0q4="
+        }
+      ]
+    },
+    {
+      "Route": "images/salad.jpg",
+      "AssetFile": "C:\\Project1\\BlogAPI\\BlogAPI\\wwwroot\\images\\salad.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "196973"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"aqlV7ZnD8oBZLpzfVovTmwNUj8JMziAsg/4EuQuj0q4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 07 Sep 2025 05:40:00 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-aqlV7ZnD8oBZLpzfVovTmwNUj8JMziAsg/4EuQuj0q4="
+        }
+      ]
+    },
+    {
+      "Route": "images/sports.8bnz7bafnh.webp",
+      "AssetFile": "C:\\Project1\\BlogAPI\\BlogAPI\\wwwroot\\images\\sports.webp",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "4810"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/webp"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"xDPZK+NaK0cP6fRwlaQ0gjkVjDRIj2Au2Riyqpg6a2Q=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 07 Sep 2025 05:35:41 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "8bnz7bafnh"
+        },
+        {
+          "Name": "label",
+          "Value": "images/sports.webp"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-xDPZK+NaK0cP6fRwlaQ0gjkVjDRIj2Au2Riyqpg6a2Q="
+        }
+      ]
+    },
+    {
+      "Route": "images/sports.webp",
+      "AssetFile": "C:\\Project1\\BlogAPI\\BlogAPI\\wwwroot\\images\\sports.webp",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "4810"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/webp"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"xDPZK+NaK0cP6fRwlaQ0gjkVjDRIj2Au2Riyqpg6a2Q=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 07 Sep 2025 05:35:41 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-xDPZK+NaK0cP6fRwlaQ0gjkVjDRIj2Au2Riyqpg6a2Q="
+        }
+      ]
+    }
+  ]
+}
