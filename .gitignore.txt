@@ -1,0 +1,17 @@
+# React
+blog-app/node_modules/
+blog-app/build/
+blog-app/dist/
+
+# ASP.NET Core
+BlogAPI/bin/
+BlogAPI/obj/
+BlogAPI/wwwroot/lib/
+
+# IDE/Editor
+.vscode/
+*.user
+*.suo
+
+# Env files
+*.env
