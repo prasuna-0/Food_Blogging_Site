@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { getAllCategories, deleteCategory } from "../../API/apiCategories";
 import CategoryForm from "./CategoryForm";
-import "../../Components/ManageRecipes.css"; // reuse the same CSS
+import "../../Components/ManageRecipes.css"; 
 import Sidebar from "../../Components/sidebar";
 
 function ManageCategories() {

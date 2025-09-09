@@ -3,7 +3,7 @@ import "../Components/About.css";
 import Footer from "./Footer";
 import girl from "../Images/girl.jpeg";
 import Form from "./Form";
-import foodbanner from "../Images/foodbanner.avif"; // <-- add a food photo in Images folder
+import foodbanner from "../Images/foodbanner.avif"; 
 
 export default function About() {
   return (
@@ -38,12 +38,10 @@ export default function About() {
             — it’s a way to connect, celebrate, and care for one another.
           </p>
 
-          {/* Contact Form */}
           <div >
             <Form />
           </div>
 <h2 style={{textAlign:"center",color:"black"}}>I Love Food!</h2>
-          {/* Extra Section */}
           <div className="about-extra">
             <img
               src={foodbanner}

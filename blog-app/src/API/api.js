@@ -7,7 +7,6 @@ const axiosInstance = axios.create({
   },
 });
 
-// Automatically attach JWT token
 axiosInstance.interceptors.request.use((config) => {
   const token = localStorage.getItem("token");
   if (token) config.headers.Authorization = `Bearer ${token}`;

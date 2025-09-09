@@ -20,7 +20,6 @@ namespace BlogAPI.Controllers
         {
             var comments = await _service.GetByRecipeIdAsync(recipeId);
 
-            // Map to DTO
             var dtos = comments.Select(c => new CommentDTO
             {
                 Id = c.Id,
@@ -28,7 +27,7 @@ namespace BlogAPI.Controllers
                 CreatedAt = c.CreatedAt,
                 RecipeId = c.RecipeId,
                 UserId = c.UserId,
-                Username = c.User.UserName  // include username
+                Username = c.User.UserName  
             }).ToList();
 
             return Ok(dtos);

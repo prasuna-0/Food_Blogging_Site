@@ -7,7 +7,7 @@ export const getUserReaction = async (recipeId, token) => {
     const res = await api.get(`/reactions/${recipeId}`, {
       headers: { Authorization: `Bearer ${token}` },
     });
-    return res.data; // should return { type: "Like" } or { type: "Dislike" } or null
+    return res.data; 
   } catch (err) {
     console.error("Failed to get user reaction:", err);
     return null;

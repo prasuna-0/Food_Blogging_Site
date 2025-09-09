@@ -33,7 +33,6 @@ export const AuthProvider = ({ children }) => {
   setToken(null);
   localStorage.clear();
 
-  // Remove axios default header
   delete api.defaults.headers.common["Authorization"];
 };
 

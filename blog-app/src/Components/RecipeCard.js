@@ -1,34 +1,4 @@
-// import React from "react";
-// import { reactRecipe } from "../API/apiRecipes";
 
-// function RecipeCard({ recipe, refresh }) {
-//   const handleReaction = async (type) => {
-//     try {
-//       await reactRecipe(recipe.Id, type);
-//       refresh(); // Refresh recipe data after reaction
-//     } catch (err) {
-//       console.error(err);
-//       alert("Failed to react: " + err.response?.data || err.message);
-//     }
-//   };
-
-//   return (
-//     <div className="recipe-card">
-//       <h3>{recipe.Title}</h3>
-//       <p>{recipe.Instructions}</p>
-//       <div className="reactions">
-//         <button onClick={() => handleReaction("Like")}>
-//           👍 {recipe.LikesCount}
-//         </button>
-//         <button onClick={() => handleReaction("Dislike")}>
-//           👎 {recipe.DislikesCount}
-//         </button>
-//       </div>
-//     </div>
-//   );
-// }
-
-// export default RecipeCard;
 import { useState, useEffect } from "react";
 import { useAuth } from "../Context/AuthContext";
 import { reactRecipe, getUserReaction } from "../API/apiReactions";
@@ -39,7 +9,6 @@ export default function RecipeCard({ recipe, refresh }) {
   const [dislikes, setDislikes] = useState(recipe.dislikesCount || 0);
   const [userReaction, setUserReaction] = useState(null);
 
-  // Fetch user's reaction for this recipe
   useEffect(() => {
     if (user && token) {
       const fetchReaction = async () => {
@@ -64,7 +33,7 @@ export default function RecipeCard({ recipe, refresh }) {
       if (type === "Dislike") setDislikes((prev) => prev + 1);
       setUserReaction(type);
 
-      if (refresh) refresh(); // optional: refresh parent list
+      if (refresh) refresh(); 
     } catch (err) {
       console.error("Failed to react:", err);
     }

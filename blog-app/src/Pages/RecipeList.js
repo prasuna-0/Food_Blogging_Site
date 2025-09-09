@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from "react";
 import { getAllRecipes } from "../API/apiRecipes";
 import RecipeCard from "../Components/RecipeCard";
-import "../Components/Recipes.css"; // Optional CSS
+import "../Components/Recipes.css"; 
 
 function RecipeList() {
   const [recipes, setRecipes] = useState([]);

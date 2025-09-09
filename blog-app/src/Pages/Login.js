@@ -1,25 +1,23 @@
 import React, { useState } from "react";
 import { useNavigate } from "react-router-dom";
-import { login as loginApi } from "../API/apiAuth"; // API call
+import { login as loginApi } from "../API/apiAuth"; 
 import { useAuth } from "../Context/AuthContext";
 
 function Login() {
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
   const navigate = useNavigate();
-  const { login: loginContext } = useAuth(); // context login function
-
+  const { login: loginContext } = useAuth(); 
   const handleLogin = async (e) => {
     e.preventDefault();
     try {
-      const response = await loginApi(email, password); // API call
+      const response = await loginApi(email, password); 
       const userData = response.data.user;
       const jwtToken = response.data.token;
 
-      loginContext(userData, jwtToken); // save user & token in context
+      loginContext(userData, jwtToken); 
       alert("Login successful!");
 
-      // Redirect based on role
       if (userData.role === "Admin") {
         navigate("/admin");
       } else {

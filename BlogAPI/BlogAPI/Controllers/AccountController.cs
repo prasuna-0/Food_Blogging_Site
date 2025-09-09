@@ -32,7 +32,6 @@ namespace BlogAPI.Controllers
 
         public async Task<IActionResult> Register([FromBody] RegisterDTO dto)
         {
-            // Default to "User" if no role provided
             var role = string.IsNullOrWhiteSpace(dto.Role) ? "User" : dto.Role;
 
             var user = new ApplicationUser
@@ -40,13 +39,12 @@ namespace BlogAPI.Controllers
                 UserName = dto.Email,
                 Email = dto.Email,
                 FullName = dto.FullName,
-                Role = role // just assign string role
+                Role = role 
             };
 
             var result = await _userManager.CreateAsync(user, dto.Password);
             if (!result.Succeeded) return BadRequest(result.Errors);
 
-            // Add role claim for JWT authorization
             await _userManager.AddClaimAsync(user, new Claim(ClaimTypes.Role, user.Role));
 
             return Ok(new
@@ -56,7 +54,6 @@ namespace BlogAPI.Controllers
             });
         }
 
-        // LOGIN
         [HttpPost("login")]
         [AllowAnonymous]
         public async Task<IActionResult> Login([FromBody] LoginDTO dto)
@@ -67,7 +64,6 @@ namespace BlogAPI.Controllers
             var passwordValid = await _userManager.CheckPasswordAsync(user, dto.Password);
             if (!passwordValid) return Unauthorized("Invalid credentials");
 
-            // Create JWT token
             var claims = new[]
             {
                 new Claim(ClaimTypes.NameIdentifier, user.Id),

@@ -9,7 +9,6 @@ function Rating({ recipeId, initialAvg, initialCount }) {
   const [stars, setStars] = useState(0);
   const [disabled, setDisabled] = useState(false);
 
-  // Fetch user's existing rating
   useEffect(() => {
     const fetchRating = async () => {
       if (!user || !token) return;
@@ -28,10 +27,10 @@ function Rating({ recipeId, initialAvg, initialCount }) {
 
   const handleRate = async (value) => {
     if (!user) return alert("Login to rate");
-    if (disabled) return; // already rated
+    if (disabled) return; 
 
     try {
-      await rateRecipe(recipeId, value, token); // pass token
+      await rateRecipe(recipeId, value, token); 
       setStars(value);
       setAvg((avg * count + value) / (count + 1));
       setCount(count + 1);

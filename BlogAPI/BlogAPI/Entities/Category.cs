@@ -12,7 +12,6 @@ namespace BlogAPI.Entities
         [MaxLength(250)]
         public string? Description { get; set; }
 
-        // Navigation property: a Category has many Recipes
         public ICollection<Recipe> Recipes { get; set; } = new List<Recipe>();
     }
 }

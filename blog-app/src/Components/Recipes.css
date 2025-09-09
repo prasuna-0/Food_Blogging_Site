@@ -1,76 +1,4 @@
-/* .recipes-container {
-  padding: 30px 20px;
-  max-width: 1200px;
-  margin: 0 auto;
-}
 
-.recipes-title {
-  text-align: center;
-  color: purple;
-  margin-bottom: 30px;
-  font-family: 'Great Vibes', cursive;
-  font-size: 2rem;
-}
-
-.recipes-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  gap: 25px;
-  justify-items: center;
-}
-
-.recipe-card {
-  background: linear-gradient(145deg, #f9e7f9, #e8d6f2);
-  border: 2px solid #D8BFD8;
-  border-radius: 20px;
-  padding: 15px;
-  width: 220px;
-  text-align: center;
-  transition: transform 0.3s, box-shadow 0.3s;
-}
-
-.recipe-card:hover {
-  transform: translateY(-5px) scale(1.03);
-  box-shadow: 0px 8px 18px rgba(0,0,0,0.2);
-}
-
-.recipe-image {
-  width: 120px;
-  height: 120px;
-  object-fit: cover;
-  border-radius: 50%;
-  margin-bottom: 10px;
-  border: 3px solid purple;
-  transition: transform 0.3s;
-}
-
-.recipe-image:hover {
-  transform: scale(1.1);
-}
-
-.recipe-name {
-  font-size: 1.1rem;
-  margin-bottom: 10px;
-  color: #4a2e63;
-  font-weight: 500;
-}
-
-.view-recipe-btn {
-  background-color: purple;
-  color: white;
-  padding: 6px 12px;
-  border-radius: 8px;
-  border: none;
-  cursor: pointer;
-  font-size: 0.9rem;
-  transition: background-color 0.3s, transform 0.2s;
-}
-
-.view-recipe-btn:hover {
-  background-color: #9b59b6;
-  transform: scale(1.05);
-} */
-/* Recipe.css */
 
 .recipes-container {
   display: flex;
@@ -101,7 +29,7 @@
 }
 
 .recipe-card h4 {
-  margin-bottom: auto; /* pushes button to bottom */
+  margin-bottom: auto; 
   text-align: center;
 }
 
@@ -120,11 +48,6 @@
 .view-button:hover {
   background-color: #9b59b6;
 }
-/* .recipe-list {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 1rem;
-} */
 
 .recipe-card {
   border: 1px solid #ccc;

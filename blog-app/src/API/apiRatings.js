@@ -7,7 +7,7 @@ export const getUserRating = async (recipeId, token) => {
     const res = await api.get(`/ratings/${recipeId}/my`, {
       headers: { Authorization: `Bearer ${token}` },
     });
-    return res.data; // { stars: number }
+    return res.data; 
   } catch (err) {
     console.error("Failed to fetch user rating:", err);
     return null;

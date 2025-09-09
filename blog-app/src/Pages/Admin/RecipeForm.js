@@ -1,7 +1,7 @@
 import { useState, useEffect } from "react";
 import { createRecipe, updateRecipe } from "../../API/apiRecipes";
 import { getAllCategories } from "../../API/apiCategories";
-import "../../Components/ManageRecipes.css"; // Make sure this file exists
+import "../../Components/ManageRecipes.css"; 
 
 export default function RecipeForm({ recipe, onSaved }) {
   const [title, setTitle] = useState("");
@@ -9,12 +9,10 @@ export default function RecipeForm({ recipe, onSaved }) {
   const [categoryId, setCategoryId] = useState("");
   const [categories, setCategories] = useState([]);
 
-  // Fetch categories on mount
   useEffect(() => {
     getAllCategories().then(setCategories);
   }, []);
 
-  // Fill form if editing
   useEffect(() => {
     if (recipe) {
       setTitle(recipe.title || "");
@@ -36,12 +34,11 @@ export default function RecipeForm({ recipe, onSaved }) {
       if (recipe) await updateRecipe(recipe.id, data);
       else await createRecipe(data);
 
-      // Reset form
       setTitle("");
       setInstructions("");
       setCategoryId("");
 
-      onSaved(); // Refresh parent list
+      onSaved(); 
     } catch (error) {
       console.error("Error saving recipe:", error);
       alert("Failed to save recipe.");

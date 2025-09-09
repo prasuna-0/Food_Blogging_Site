@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { useNavigate } from "react-router-dom";
-import { register } from "../API/apiAuth"; // named import
-import "../Components/AuthForm.css"; // CSS file for styling
+import { register } from "../API/apiAuth"; 
+import "../Components/AuthForm.css"; 
 
 function Register() {
   const [fullName, setFullName] = useState("");
@@ -19,7 +19,6 @@ function Register() {
     } catch (err) {
       console.error(err);
 
-      // Extract meaningful backend errors
       let message = "Registration failed";
       if (err.response && err.response.data) {
         if (Array.isArray(err.response.data)) {

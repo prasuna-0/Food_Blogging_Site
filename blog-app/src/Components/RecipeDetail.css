@@ -1,6 +1,4 @@
-/* RecipeDetail.css */
 
-/* Container */
 .recipe-page {
   max-width: 850px;
   margin: 40px auto;
@@ -8,7 +6,7 @@
   font-family: 'Arial', sans-serif;
   color: #2e2e2e;
   line-height: 1.7;
-  background: #faf5fc; /* subtle background */
+  background: #faf5fc; 
   border-radius: 15px;
 }
 
@@ -36,7 +34,6 @@
   box-shadow: 0px 8px 20px rgba(0,0,0,0.15);
 }
 
-/* Section Styling */
 .section {
   margin-bottom: 35px;
   padding: 15px;
@@ -68,7 +65,6 @@
   margin-bottom: 10px;
 }
 
-/* Ratings */
 .rating-stars {
   font-size: 30px;
   cursor: pointer;
@@ -80,7 +76,6 @@
   transform: scale(1.2);
 }
 
-/* Comments */
 .comment-section ul {
   margin-top: 10px;
   list-style-type: disc;
@@ -110,7 +105,6 @@
   transform: scale(1.05);
 }
 
-/* Responsive Design */
 @media (max-width: 600px) {
   .recipe-page {
     padding: 15px;
@@ -131,11 +125,10 @@
 }
 
 
-/* Page layout */
 .page-container {
   display: flex;
   flex-direction: column;
-  min-height: 100vh; /* full viewport height */
+  min-height: 100vh; 
 }
 
 .content-wrap {
@@ -239,7 +232,6 @@
   background-color: #e0d4f7;
 }
 
-/* Footer styling */
 
 .recipe-detail-page {
   max-width: 800px;

@@ -7,14 +7,14 @@ function Reactions({ recipeId, initialLikes, initialDislikes }) {
   const { user, token } = useAuth();
   const [likes, setLikes] = useState(initialLikes);
   const [dislikes, setDislikes] = useState(initialDislikes);
-  const [userReaction, setUserReaction] = useState(null); // Track user's reaction
+  const [userReaction, setUserReaction] = useState(null); 
 
   useEffect(() => {
     if (!user || !token) return;
 
     const fetchReaction = async () => {
       try {
-        const res = await getUserReaction(recipeId, token); // GET /reactions/{recipeId}/my
+        const res = await getUserReaction(recipeId, token); 
         setUserReaction(res?.type || null);
       } catch (err) {
         console.error("Failed to fetch user reaction:", err);
@@ -26,13 +26,13 @@ function Reactions({ recipeId, initialLikes, initialDislikes }) {
 
   const handleReact = async (type) => {
     if (!user) return alert("You must be logged in to react");
-    if (userReaction) return; // Already reacted, do nothing
+    if (userReaction) return; 
 
     try {
       await reactRecipe(recipeId, type, token);
       if (type === "Like") setLikes((prev) => prev + 1);
       if (type === "Dislike") setDislikes((prev) => prev + 1);
-      setUserReaction(type); // Lock further reactions
+      setUserReaction(type); 
     } catch (err) {
       console.error("Failed to react:", err);
       alert("Failed to register reaction");

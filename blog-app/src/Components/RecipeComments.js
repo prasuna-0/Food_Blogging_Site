@@ -4,7 +4,7 @@ import api from "../API/api";
 import { useAuth } from "../Context/AuthContext";
 
 export default function RecipeComments() {
-  const { id: recipeId } = useParams(); // recipeId from URL
+  const { id: recipeId } = useParams(); 
   const { user, token } = useAuth();
 
   const [comments, setComments] = useState([]);
@@ -12,7 +12,6 @@ export default function RecipeComments() {
   const [editingCommentId, setEditingCommentId] = useState(null);
   const [editingContent, setEditingContent] = useState("");
 
-  // Fetch comments
   const fetchComments = async () => {
     try {
       const res = await api.get(`/comments/recipe/${recipeId}`);
@@ -26,7 +25,6 @@ export default function RecipeComments() {
     fetchComments();
   }, [recipeId]);
 
-  // Add new comment
   const handleAddComment = async () => {
     if (!token) return alert("Login to comment");
     if (!newComment.trim()) return alert("Comment cannot be empty");
@@ -45,7 +43,6 @@ export default function RecipeComments() {
     }
   };
 
-  // Delete comment
   const handleDeleteComment = async (id) => {
     if (!token) return alert("Login required");
     if (!window.confirm("Are you sure you want to delete this comment?")) return;
@@ -61,13 +58,11 @@ export default function RecipeComments() {
     }
   };
 
-  // Start editing comment
   const handleEditClick = (comment) => {
     setEditingCommentId(comment.id);
     setEditingContent(comment.content);
   };
 
-  // Submit edit
   const handleEditSubmit = async (id) => {
     if (!token) return alert("Login required");
     if (!editingContent.trim()) return alert("Comment cannot be empty");
@@ -91,7 +86,6 @@ export default function RecipeComments() {
     <div className="recipe-comments">
       <h3>Comments ({comments.length})</h3>
 
-      {/* Add new comment */}
       {user && (
         <div className="add-comment">
           <textarea
@@ -105,7 +99,6 @@ export default function RecipeComments() {
         </div>
       )}
 
-      {/* Comment list */}
       <div className="comments-list">
         {comments.length === 0 && <p>No comments yet.</p>}
         {comments.map((c) => (
@@ -114,7 +107,6 @@ export default function RecipeComments() {
               <strong>{c.user.fullName || c.user.username}:</strong>
             </p>
 
-            {/* Editing UI */}
             {editingCommentId === c.id ? (
               <>
                 <textarea
@@ -132,7 +124,6 @@ export default function RecipeComments() {
               {new Date(c.createdAt).toLocaleString()}
             </p>
 
-            {/* Edit/Delete buttons (only for owner or admin) */}
             {user && (user.id === c.user.id || user.role === "Admin") && editingCommentId !== c.id && (
               <div className="comment-actions">
                 <button onClick={() => handleEditClick(c)}>Edit</button>

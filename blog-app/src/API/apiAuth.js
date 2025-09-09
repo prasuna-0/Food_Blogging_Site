@@ -1,17 +1,15 @@
-import api from "./api"; // your axios instance
+import api from "./api"; 
 
 export const register = async (fullName, email, password, role = "User") => {
   return await api.post("/account/register", {
-    fullName,  // must match DTO property names
+    fullName,  
     email,
     password,
     role
   });
 };
 
-// export const login = async (email, password) => {
-//   return await api.post("/account/login", { email, password });
-// };
+
 export const login = async (email, password) => {
   return await api.post("/account/login", { email, password });
 };

@@ -1,15 +1,4 @@
-/* .manage-recipes-container {
-  padding: 20px;
-  max-width: 1000px;
-  margin: auto;
-}
 
-.title {
-  margin-bottom: 20px;
-  font-weight: bold;
-}
-
-/* Recipe cards */
 .manage-recipes-container {
   max-width: 900px;
   margin: 40px auto;
@@ -205,7 +194,6 @@
   background-color: #d32f2f;
 }
 
-/* No categories message */
 .no-recipes {
   grid-column: 1 / -1;
   text-align: center;
@@ -214,7 +202,6 @@
   margin-top: 2rem;
 }
 
-/* Navbar tweaks */
 .navbar {
   border-bottom: 1px solid #eaeaea;
 }
@@ -232,7 +219,6 @@
   z-index: 999;
 }
 
-/* Responsive adjustments */
 @media (max-width: 768px) {
   .recipes-grid {
     grid-template-columns: 1fr;

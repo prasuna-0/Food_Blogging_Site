@@ -1,107 +1,4 @@
-// import { useEffect, useState } from "react";
-// import { Link } from "react-router-dom";
-// import Sidebar from "../../Components/sidebar";
 
-// function AdminDashboard() {
-//   const [sidebarOpen, setSidebarOpen] = useState(true);
-//   const [recipes, setRecipes] = useState([]);
-
-//   useEffect(() => {
-//     fetch("http://localhost:5091/api/recipes")
-//       .then((res) => res.json())
-//       .then((data) => setRecipes(data))
-//       .catch((err) => console.error("Error fetching recipes:", err));
-//   }, []);
-
-//   const handleDelete = (id) => {
-//     if (window.confirm("Are you sure you want to delete this recipe?")) {
-//       fetch(`http://localhost:5091/api/recipes/${id}`, {
-//         method: "DELETE",
-//       })
-//         .then(() => setRecipes(recipes.filter((r) => r.id !== id)))
-//         .catch((err) => console.error("Delete failed:", err));
-//     }
-//   };
-
-//   return (
-//     <div className="d-flex">
-//       {/* Sidebar */}
-//       <Sidebar isOpen={sidebarOpen} onClose={() => setSidebarOpen(false)} />
-
-//       {/* Main content */}
-//       <div
-//         className="flex-grow-1 p-4"
-//         style={{ marginLeft: sidebarOpen ? "240px" : "0", transition: "0.3s" }}
-//       >
-//         {/* Navbar */}
-//         <nav className="navbar navbar-expand-lg navbar-light bg-light shadow-sm px-3 mb-4">
-//           <button
-//             className="btn btn-outline-secondary  me-3"
-//             onClick={() => setSidebarOpen(true)}
-//           >
-//             ☰
-//           </button>
-//           <a className="navbar-brand fw-bold" href="#">
-//             Admin Dashboard
-//           </a>
-//           <div className="ms-auto d-flex align-items-center">
-//             <span className="me-3 fw-semibold">Admin</span>
-//             <img
-//               src="https://via.placeholder.com/40"
-//               alt="profile"
-//               className="rounded-circle border"
-//             />
-//           </div>
-//         </nav>
-
-//         <h2 className="mb-4 fw-bold">📋 Recipes Management</h2>
-
-//         <div className="row">
-//           {recipes.length === 0 && <p className="text-muted">No recipes found.</p>}
-
-//           {recipes.map((recipe) => (
-//             <div key={recipe.id} className="col-md-6 col-lg-4 mb-4">
-//               <div className="card shadow-sm h-100">
-//                 <div className="card-body d-flex flex-column">
-//                   <h5 className="card-title fw-bold">{recipe.title}</h5>
-//                   <p className="card-text text-muted" style={{ flexGrow: 1 }}>
-//                     {recipe.instructions?.slice(0, 100)}...
-//                   </p>
-
-//                   {/* Stats */}
-//                   <div className="mb-3">
-//                     <span className="me-3">⭐ {recipe.averageRating || 0}</span>
-//                     <span className="me-3">💬 {recipe.comments?.length || 0}</span>
-//                     <span className="me-2">👍 {recipe.likesCount || 0}</span>
-//                     <span>👎 {recipe.dislikesCount || 0}</span>
-//                   </div>
-
-//                   {/* Buttons */}
-//                   <div className="d-flex justify-content-between">
-//                     <Link
-//                       to={`/admin/recipes/edit/${recipe.id}`}
-//                       className="btn btn-sm btn-primary"
-//                     >
-//                       ✏ Edit
-//                     </Link>
-//                     <button
-//                       onClick={() => handleDelete(recipe.id)}
-//                       className="btn btn-sm btn-danger"
-//                     >
-//                       🗑 Delete
-//                     </button>
-//                   </div>
-//                 </div>
-//               </div>
-//             </div>
-//           ))}
-//         </div>
-//       </div>
-//     </div>
-//   );
-// }
-
-// export default AdminDashboard;
 import { useEffect, useState } from "react";
 import Sidebar from "../../Components/sidebar";
 import {
@@ -116,9 +13,8 @@ function AdminDashboard() {
   const [sidebarOpen, setSidebarOpen] = useState(true);
   const [recipes, setRecipes] = useState([]);
   const [categories, setCategories] = useState([]);
-  const [editRecipe, setEditRecipe] = useState(null); // null means form hidden
+  const [editRecipe, setEditRecipe] = useState(null); 
 
-  // Form states
   const [title, setTitle] = useState("");
   const [instructions, setInstructions] = useState("");
   const [categoryId, setCategoryId] = useState("");
@@ -207,14 +103,12 @@ function AdminDashboard() {
 
   return (
     <div className="d-flex">
-      {/* Sidebar */}
       <Sidebar isOpen={sidebarOpen} onClose={() => setSidebarOpen(false)} />
 
       <div
         className="flex-grow-1 p-4"
         style={{ marginLeft: sidebarOpen ? "240px" : "0", transition: "0.3s" }}
       >
-        {/* Navbar */}
         <nav className="navbar navbar-expand-lg navbar-light bg-light shadow-sm px-3 mb-4">
           <button
             className="btn btn-outline-secondary me-3"
@@ -229,7 +123,6 @@ function AdminDashboard() {
 
         <h2 className="mb-4 fw-bold">📋 Manage Recipes</h2>
 
-        {/* Show form only when editing */}
         {editRecipe && (
           <div className="mb-5">
             <h3>Edit Recipe: {editRecipe.title}</h3>
@@ -285,7 +178,6 @@ function AdminDashboard() {
           </div>
         )}
 
-        {/* Recipes Grid */}
         <div
           className="recipes-grid"
           style={{

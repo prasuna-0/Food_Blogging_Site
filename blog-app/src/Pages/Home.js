@@ -29,7 +29,6 @@ export default function Home() {
           <h3>Bringing Recipes to Life~</h3>
         </div>
 
-        {/* Recipe Thumbnails */}
         <div className='image-row'>
           <div style={{ textAlign: "center" }}>
             <img src={Momo} alt=''/>
@@ -75,7 +74,6 @@ export default function Home() {
         ))}
       </ul>
     </div>
-        {/* More Recipes Button */}
         <div style={{ display: "flex", justifyContent: "center", marginTop: "20px" }}>
           <button
             type="button"
@@ -94,7 +92,6 @@ export default function Home() {
           </button>
         </div>
 
-        {/* About Me Card */}
         <div className="card mb-3"
           style={{
             border: "2px solid #D8BFD8",
@@ -125,7 +122,6 @@ export default function Home() {
             </div>
           </div>
 
-          {/* About Me Button */}
           <div style={{ display: "flex", justifyContent: "center", marginTop: "20px" }}>
             <button
               type="button"
@@ -148,12 +144,10 @@ export default function Home() {
           </div>
         </div>
 
-        {/* Contact Form */}
         <div>
           <Form/>
         </div>
 
-        {/* Footer */}
         <div>
           <Footer/>
         </div>

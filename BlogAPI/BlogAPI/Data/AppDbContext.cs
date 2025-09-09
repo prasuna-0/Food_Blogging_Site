@@ -50,14 +50,12 @@ namespace BlogAPI.Data
                 .HasIndex(r => new { r.UserId, r.RecipeId })
                 .IsUnique();
 
-            // Category → Recipes
             builder.Entity<Recipe>()
                 .HasOne(r => r.Category)
                 .WithMany(c => c.Recipes)
                 .HasForeignKey(r => r.CategoryId)
                 .OnDelete(DeleteBehavior.Restrict);
 
-            // Author → Recipes
             builder.Entity<Recipe>()
                 .HasOne(r => r.Author)
                 .WithMany()
